@@ -191,7 +191,7 @@
     <div class="info">
       <div class="info-item">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c2545f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg>
-        <div><b>선물은 괜찮아요</b><p>와 주시는 것만으로 충분해요. 빈손으로 편하게 오세요.<br><strong style="color:var(--rose-d)">휴지·세제 금지령 발동!</strong> 이미 1년치 쌓였어요.</p></div>
+        <div><b>선물은 괜찮아요</b><p>와 주시는 것만으로 충분해요. 빈손으로 편하게 오세요.</p></div>
       </div>
       <div class="info-item">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c2545f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>
@@ -221,7 +221,7 @@
 <script>
 /* ===== 여기만 고치면 됩니다 ===== */
 const CONFIG = {
-  date: '2026-11-28T00:00',
+  date: '2026-12-16T00:00',
   addressFull: '대전광역시 유성구 배울2로 6 테크노밸리1단지 104동 701호',
   mapQuery: '대전광역시 유성구 배울2로 6'
 };
@@ -252,7 +252,7 @@ function tick(){
   const today = new Date(); today.setHours(0,0,0,0);
   const evDay = new Date(ev); evDay.setHours(0,0,0,0);
   const dd = Math.round((evDay - today) / 86400000);
-  $('ddayPill').textContent = dd > 0 ? `D-${dd} · 11월 28일, 우리 집에 초대합니다` : dd === 0 ? 'D-DAY · 오늘 만나요!' : '와 주셔서 고마웠어요';
+  $('ddayPill').textContent = dd > 0 ? `D-${dd} · 12월 16일, 우리 집에 초대합니다` : dd === 0 ? 'D-DAY · 오늘 만나요!' : '와 주셔서 고마웠어요';
 }
 tick(); setInterval(tick, 60000);
 
